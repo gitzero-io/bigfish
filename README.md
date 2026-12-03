@@ -16,6 +16,10 @@
 
 > A Chrome Web Store version is coming. For now, Big Fish installs directly from this page.
 
+**Watch the whole install (48 seconds):**
+
+https://github.com/user-attachments/assets/a9592924-4f8f-475f-96f4-ba463f218889
+
 1. **[Download the latest release](../../releases/latest)** (the `BigFish-x.y.z.zip` file) and unzip it.
    Move the **BigFish** folder somewhere permanent, like Documents.
 2. Copy and paste **`chrome://extensions`** into Chrome's address bar.
