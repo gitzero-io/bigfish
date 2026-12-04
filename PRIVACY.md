@@ -2,7 +2,7 @@
 
 Short version: Big Fish doesn't collect, store or sell anything about you. It has no account, no analytics and no server of its own.
 
-Effective December 3, 2026
+Effective December 4, 2026
 
 ## What Big Fish does
 
@@ -22,13 +22,19 @@ Your browser requests public data directly from these services. Big Fish doesn't
 
 - **Polymarket** public data: markets, trades, order books, price history. To find a game, Big Fish sends the two team names to Polymarket's public search.
 
-- **ESPN** public site data: team lists and recent results.
+- **ESPN** public site data: team lists, recent results and injury reports.
+
+- **US National Weather Service** (api.weather.gov), for NFL games in open-air stadiums: the forecast at the stadium around kickoff. Only the stadium's coordinates are sent.
 
 - **GitHub**, at most once every 6 hours, to check whether a newer version of Big Fish has been released. Nothing is sent except the request itself.
 
 ## What it stores
 
-Only your settings (time window, trade size filter, theme), a cached list of team names and the latest version number it found, kept in your browser's extension storage. Removing the extension deletes them.
+Only your settings (time window, trade size filter, theme), the games you turned alerts on for, and short-lived caches (team names, weather, public wallet records, the latest version number), kept in your browser's extension storage. Removing the extension deletes them.
+
+## Alerts
+
+If you turn on alerts for a game, Big Fish checks that game's public trades and prices about once a minute while Chrome is running, and shows a desktop notification when a big order or your price level hits. The list of games you follow stays on your computer. Alerts stop when the game settles, after 4 days, or when you turn them off.
 
 ## What it never does
 
